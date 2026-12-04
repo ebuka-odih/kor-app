@@ -1,0 +1,6 @@
+{
+  "name": "Kora — Voice-First Personal AI Assistant",
+  "description": "High-fidelity mobile design concept and interactive prototype for a voice-first personal AI assistant tailored for Nigeria and global users.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
